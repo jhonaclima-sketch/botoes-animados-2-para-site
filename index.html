@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Botões Animados 2 para Site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">VITRINE <b>•</b> PARTE 2 <b>•</b> BOTÕES</div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema claro e escuro">
+      <span id="themeIcon">☀️</span><span id="themeLabel">Tema claro</span>
+    </button>
+  </div>
+
+  <header class="hero">
+    <h1>Botões <span class="grad">Animados 2</span></h1>
+    <p>A segunda leva: modelos novos em estilo premium — vidro, neon, líquido, magnético e até um botão que foge do mouse. Teste cada um aqui e copie o código pronto pra colar no seu site.</p>
+    <div class="stats">
+      <span><b>29</b> modelos</span>
+      <span>HTML + CSS <b>(+ JS quando precisa)</b></span>
+      <span>Clicou, <b>copiou</b></span>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="search-row">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="search" type="search" placeholder="Buscar botão… ex.: neon, líquido, excluir" aria-label="Buscar botão">
+      </label>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria">
+      <button class="chip on" type="button" data-filter="todos">Todos</button>
+      <button class="chip" type="button" data-filter="premium">Premium</button>
+      <button class="chip" type="button" data-filter="vidro-neon">Vidro e Neon</button>
+      <button class="chip" type="button" data-filter="movimento">Movimento</button>
+      <button class="chip" type="button" data-filter="acoes">Ações</button>
+      <button class="chip" type="button" data-filter="divertidos">Divertidos</button>
+    </div>
+  </div>
+
+  <!-- DESTAQUE -->
+  <section class="feature searchable" data-cat="divertidos" data-name="botão que foge do mouse entrar fugitivo divertido">
+    <div class="feature-head">
+      <div>
+        <h2>O botão que foge do mouse</h2>
+        <p>O clássico da tela de login: tente clicar em <b>Entrar</b> e ele pula pra outro canto. Funciona com mouse e com o dedo no celular.</p>
+      </div>
+      <span class="badge">★ DESTAQUE</span>
+    </div>
+    <div class="arena" id="arena">
+      <span class="hint">Tente clicar em Entrar 👇</span>
+      <span class="tries" id="tries">tentativas: 0</span>
+      <button id="fleeBtn" type="button">Entrar</button>
+    </div>
+    <div class="feature-foot">
+      <span id="fleeMsg">Ele é rápido… boa sorte!</span>
+      <span style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="ghost-btn" id="fleeReset" type="button">Trazer de volta</button>
+        <button class="copy" type="button" data-code="foge">⧉ Copiar código</button>
+      </span>
+    </div>
+  </section>
+
+  <main class="grid" id="grid"></main>
+  <div class="empty" id="empty">Nenhum botão encontrado com esse nome. Tente “neon”, “vidro” ou limpe a busca.</div>
+
+  <section class="how">
+    <h2>Como usar no seu site</h2>
+    <p>Cada código já vem completo e independente: é só colar e trocar o texto. Nenhum modelo depende de biblioteca.</p>
+    <div class="steps">
+      <div class="step"><span class="n">PASSO 1</span><h3>Copie o código</h3>
+        <p>Clique em <b>Copiar código</b> no cartão do botão que você quer.</p></div>
+      <div class="step"><span class="n">PASSO 2</span><h3>Cole no seu HTML</h3>
+        <p>Cole no lugar onde o botão vai aparecer. O <code>&lt;style&gt;</code> pode ficar junto ou ir pro seu arquivo CSS.</p></div>
+      <div class="step"><span class="n">PASSO 3</span><h3>Troque texto e cor</h3>
+        <p>Mude o texto do botão e as cores em hexadecimal (ex.: <code>#7c3aed</code>) pelas cores do seu site.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Jonathan Fragoso</span>
+    <span>Botões Animados 2 — vitrine de componentes</span>
+  </footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
